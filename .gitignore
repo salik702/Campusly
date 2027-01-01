@@ -49,4 +49,4 @@ node_modules/
 .env*.local
 test-results/
 playwright-report/
-Images/
+/Images/
