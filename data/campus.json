@@ -1,0 +1,2083 @@
+{
+  "meta": {
+    "name": "CAMPUSLY",
+    "campusName": "University of South Asia — Cantt Campus",
+    "shortName": "USA Cantt Campus",
+    "tagline": "Your Campus. Your Direction. Your Companion.",
+    "address": "47 Tufail Road, Lahore Cantt",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "coordinates": [
+      74.3792398,
+      31.533199
+    ],
+    "osmWayId": 689593892,
+    "boundary": [
+      [
+        74.377832,
+        31.533638
+      ],
+      [
+        74.379265,
+        31.533616
+      ],
+      [
+        74.379226,
+        31.532491
+      ],
+      [
+        74.378669,
+        31.532477
+      ],
+      [
+        74.377799,
+        31.532457
+      ],
+      [
+        74.377809,
+        31.532831
+      ],
+      [
+        74.377824,
+        31.533183
+      ]
+    ],
+    "mapCenter": [
+      74.37855,
+      31.53304
+    ],
+    "mapZoom": 18,
+    "lastUpdated": "2026-12-25",
+    "version": "1.0.0",
+    "attribution": "Boundary © OpenStreetMap contributors (ODbL). Basemap tiles © OpenStreetMap contributors. Campus photos supplied by the project developer.",
+    "coordinateNotice": "The campus boundary and main-entrance pin come from OpenStreetMap and Google Maps. Building footprints, heights, walkways and all other graph coordinates are schematic placeholders unless marked verified; they are not survey-grade. Verify every location on site before treating it as official.",
+    "sources": [
+      {
+        "id": "usa-home",
+        "label": "University of South Asia — official website",
+        "url": "https://usa.edu.pk/",
+        "accessed": "2026-12-25",
+        "note": "Cantt Campus address and contact details."
+      },
+      {
+        "id": "usa-facilities",
+        "label": "University of South Asia — Campus Facilities",
+        "url": "https://usa.edu.pk/best-university-campus-facilities/",
+        "accessed": "2026-12-25",
+        "note": "Lists classrooms, computer labs, library, cafeteria, sports grounds and other facilities; does not give building coordinates."
+      },
+      {
+        "id": "usa-visit",
+        "label": "University of South Asia — Campus Visit",
+        "url": "https://usa.edu.pk/campus-visit-in-lahore/",
+        "accessed": "2026-12-25",
+        "note": "Confirms Cantt Campus at 47 Tufail Road and links to the official Google Maps pin."
+      },
+      {
+        "id": "google-pin",
+        "label": "Google Maps place pin — University of South Asia",
+        "url": "https://maps.app.goo.gl/bwBXPLSCpN4nvCph6",
+        "accessed": "2026-12-25",
+        "note": "Resolved place coordinates: 31.533199, 74.3792398. No Google map tiles are downloaded, stored or bundled."
+      },
+      {
+        "id": "osm-way",
+        "label": "OpenStreetMap way 689593892 — University of South Asia",
+        "url": "https://www.openstreetmap.org/way/689593892",
+        "accessed": "2026-12-25",
+        "note": "Campus boundary polygon (ODbL). The only OSM-tagged feature inside the boundary was the university polygon itself."
+      },
+      {
+        "id": "osm-copyright",
+        "label": "OpenStreetMap copyright",
+        "url": "https://www.openstreetmap.org/copyright",
+        "accessed": "2026-12-25",
+        "note": "Data © OpenStreetMap contributors, ODbL 1.0."
+      },
+      {
+        "id": "developer-photos",
+        "label": "Developer-supplied campus photographs",
+        "url": "Images/ (local folder, 24 files)",
+        "accessed": "2026-12-25",
+        "note": "Interior/exterior photos of HBS labs, classroom block, RC Building, cafeteria, basketball hoop, Love Garden and Playground. Associations follow filenames and visible content."
+      },
+      {
+        "id": "esri-imagery",
+        "label": "Esri World Imagery — visual reference only",
+        "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+        "accessed": "2026-12-25",
+        "note": "Used only to understand the general campus layout while drawing schematic footprints. Imagery is not redistributed in this app."
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "academic",
+      "name": "Academic Buildings",
+      "color": "#3b82f6",
+      "icon": "building",
+      "description": "Teaching blocks, faculties and academic spaces."
+    },
+    {
+      "id": "classroom",
+      "name": "Classrooms",
+      "color": "#60a5fa",
+      "icon": "presentation",
+      "description": "Lecture rooms and teaching spaces."
+    },
+    {
+      "id": "laboratory",
+      "name": "Laboratories",
+      "color": "#22d3ee",
+      "icon": "flask",
+      "description": "Computer and specialist laboratories."
+    },
+    {
+      "id": "library",
+      "name": "Library",
+      "color": "#a78bfa",
+      "icon": "book",
+      "description": "Study spaces, book bank and learning resources."
+    },
+    {
+      "id": "administration",
+      "name": "Administration",
+      "color": "#f59e0b",
+      "icon": "landmark",
+      "description": "Offices and student services."
+    },
+    {
+      "id": "cafeteria",
+      "name": "Food & Dining",
+      "color": "#fb7185",
+      "icon": "utensils",
+      "description": "Cafeteria and places to eat."
+    },
+    {
+      "id": "student",
+      "name": "Student Facilities",
+      "color": "#38bdf8",
+      "icon": "users",
+      "description": "Spaces to meet, rest and belong."
+    },
+    {
+      "id": "sports",
+      "name": "Sports & Recreation",
+      "color": "#2dd4bf",
+      "icon": "trophy",
+      "description": "Grounds and outdoor recreation."
+    },
+    {
+      "id": "washroom",
+      "name": "Washrooms",
+      "color": "#94a3b8",
+      "icon": "bath",
+      "description": "Washroom locations once verified."
+    },
+    {
+      "id": "gate",
+      "name": "Entrances",
+      "color": "#facc15",
+      "icon": "gate",
+      "description": "Campus access points."
+    },
+    {
+      "id": "landmark",
+      "name": "Landmarks",
+      "color": "#818cf8",
+      "icon": "pin",
+      "description": "Useful places to orient yourself."
+    }
+  ],
+  "buildings": [
+    {
+      "id": "bld-hbs",
+      "name": "HBS Block",
+      "shortName": "HBS",
+      "category": "laboratory",
+      "description": "Home to two computer labs documented in the supplied campus photographs. 'HBS' is kept as labelled in the source files; its full name, room numbers and exact footprint still need administrator confirmation.",
+      "status": "estimated",
+      "footprint": [
+        [
+          74.37783,
+          31.53284
+        ],
+        [
+          74.37809,
+          31.53284
+        ],
+        [
+          74.37809,
+          31.5326
+        ],
+        [
+          74.37783,
+          31.5326
+        ]
+      ],
+      "center": [
+        74.37796,
+        31.53272
+      ],
+      "heightMeters": 13,
+      "floors": 3,
+      "photoIds": [
+        "hbs1",
+        "hbs1-1",
+        "hbs1-3",
+        "hbs2",
+        "hbs2-6"
+      ],
+      "facilities": [
+        "HBS Computer Lab 1",
+        "HBS Computer Lab 2",
+        "Air-conditioned computer labs",
+        "Desktop workstations"
+      ],
+      "tags": [
+        "hbs",
+        "computer lab",
+        "computer science",
+        "cs",
+        "it",
+        "lab",
+        "workstation"
+      ],
+      "source": "Developer-supplied photographs (HBS1*, HBS2*). Footprint is an approximate schematic based on public satellite reference.",
+      "notes": "Photo-confirmed destination. Building footprint/position is estimated and not survey-grade."
+    },
+    {
+      "id": "bld-rc",
+      "name": "RC Building",
+      "shortName": "RC",
+      "category": "academic",
+      "description": "A distinctive red-brick rotunda documented in the supplied photographs. 'RC' is kept exactly as labelled in the source files; its full name and function need verification.",
+      "status": "estimated",
+      "footprint": [
+        [
+          74.378985,
+          31.5326
+        ],
+        [
+          74.378956,
+          31.532685
+        ],
+        [
+          74.378885,
+          31.53272
+        ],
+        [
+          74.378814,
+          31.532685
+        ],
+        [
+          74.378785,
+          31.5326
+        ],
+        [
+          74.378814,
+          31.532515
+        ],
+        [
+          74.378885,
+          31.53248
+        ],
+        [
+          74.378956,
+          31.532515
+        ]
+      ],
+      "center": [
+        74.378885,
+        31.5326
+      ],
+      "heightMeters": 7.5,
+      "floors": 2,
+      "photoIds": [
+        "rc",
+        "rc-1",
+        "rc-2"
+      ],
+      "facilities": [
+        "Red-brick rotunda entrance",
+        "Paved forecourt",
+        "Adjacent outdoor basketball hoop"
+      ],
+      "tags": [
+        "rc",
+        "red brick",
+        "rotunda",
+        "building"
+      ],
+      "source": "Developer-supplied photographs (RC*, RC_1, RC_2). Footprint is a schematic octagon, not a measured outline.",
+      "notes": "Photo-confirmed building. Full name, function and exact outline are unverified."
+    },
+    {
+      "id": "bld-classroom",
+      "name": "Classroom Block",
+      "shortName": "Classrooms",
+      "category": "classroom",
+      "description": "Classroom interiors shown in the supplied photographs include a tiered lecture room and a room with movable desks. Room numbers and floor levels are not confirmed.",
+      "status": "estimated",
+      "footprint": [
+        [
+          74.37823,
+          31.5329
+        ],
+        [
+          74.37855,
+          31.5329
+        ],
+        [
+          74.37855,
+          31.53282
+        ],
+        [
+          74.37839,
+          31.53282
+        ],
+        [
+          74.37839,
+          31.53273
+        ],
+        [
+          74.37823,
+          31.53273
+        ]
+      ],
+      "center": [
+        74.37838,
+        31.53282
+      ],
+      "heightMeters": 9.5,
+      "floors": 2,
+      "photoIds": [
+        "classroom",
+        "classroom-1",
+        "classroom-2"
+      ],
+      "facilities": [
+        "Classrooms with AV displays",
+        "Tiered seating in one room",
+        "Ceiling fans and air conditioning"
+      ],
+      "tags": [
+        "classroom",
+        "class",
+        "lecture",
+        "room",
+        "seats",
+        "teaching"
+      ],
+      "source": "Developer-supplied photographs (classc*, classc_1, classc_2). Footprint is an approximate schematic.",
+      "notes": "Photo-confirmed classrooms. Room numbers are deliberately not invented."
+    },
+    {
+      "id": "bld-cafeteria",
+      "name": "Cafeteria",
+      "shortName": "Cafeteria",
+      "category": "cafeteria",
+      "description": "The campus cafeteria is documented in supplied photographs and listed on the official facilities page. The building position shown here is a schematic placeholder until it is verified on site.",
+      "status": "demonstration",
+      "footprint": [
+        [
+          74.37856,
+          31.53317
+        ],
+        [
+          74.37874,
+          31.53317
+        ],
+        [
+          74.37874,
+          31.53306
+        ],
+        [
+          74.37856,
+          31.53306
+        ]
+      ],
+      "center": [
+        74.37865,
+        31.533115
+      ],
+      "heightMeters": 7.5,
+      "floors": 1,
+      "photoIds": [
+        "cafe",
+        "cafe-1"
+      ],
+      "facilities": [
+        "Dining hall",
+        "Seating area",
+        "Cafeteria listed on official facilities page"
+      ],
+      "tags": [
+        "cafeteria",
+        "cafe",
+        "food",
+        "lunch",
+        "snack",
+        "eat",
+        "dining"
+      ],
+      "source": "Official facilities page (usa.edu.pk/best-university-campus-facilities) and developer-supplied cafe photos. Position is a schematic placeholder.",
+      "notes": "Facility and interior are photo-confirmed; the location is demonstration-only until verified."
+    },
+    {
+      "id": "bld-library",
+      "name": "Library",
+      "shortName": "Library",
+      "category": "library",
+      "description": "Library facilities are listed on the official university website, but no library photograph or verified location was found. This building position is a schematic placeholder.",
+      "status": "demonstration",
+      "footprint": [
+        [
+          74.37796,
+          31.53327
+        ],
+        [
+          74.37822,
+          31.53327
+        ],
+        [
+          74.37822,
+          31.5331
+        ],
+        [
+          74.37796,
+          31.5331
+        ]
+      ],
+      "center": [
+        74.37809,
+        31.533185
+      ],
+      "heightMeters": 11,
+      "floors": 2,
+      "photoIds": [],
+      "facilities": [
+        "Library collection (official)",
+        "Study areas (official)",
+        "Book bank and photocopy services (official)"
+      ],
+      "tags": [
+        "library",
+        "books",
+        "study",
+        "quiet",
+        "book bank",
+        "research"
+      ],
+      "source": "Official facilities page (usa.edu.pk/best-university-campus-facilities). No location source found.",
+      "notes": "Facility existence is official; position is a schematic placeholder with no photograph."
+    },
+    {
+      "id": "bld-admin",
+      "name": "Administration & Student Services",
+      "shortName": "Admin",
+      "category": "administration",
+      "description": "A schematic placeholder for administration and student services. Specific office names and exact locations are not verified; check the directory for confirmed information.",
+      "status": "demonstration",
+      "footprint": [
+        [
+          74.37902,
+          31.53306
+        ],
+        [
+          74.37917,
+          31.53306
+        ],
+        [
+          74.37917,
+          31.53295
+        ],
+        [
+          74.37902,
+          31.53295
+        ]
+      ],
+      "center": [
+        74.379095,
+        31.533005
+      ],
+      "heightMeters": 8.5,
+      "floors": 2,
+      "photoIds": [],
+      "facilities": [
+        "Administration (schematic)",
+        "Student services (schematic)"
+      ],
+      "tags": [
+        "admin",
+        "administration",
+        "office",
+        "registrar",
+        "accounts",
+        "admissions"
+      ],
+      "source": "Schematic placeholder. Office names were not verified from public sources.",
+      "notes": "Demonstration-only building. Replace with verified offices in Admin."
+    }
+  ],
+  "destinations": [
+    {
+      "id": "dest-hbs-lab-1",
+      "name": "HBS Computer Lab 1",
+      "category": "laboratory",
+      "buildingId": "bld-hbs",
+      "nodeId": "hbs_entrance",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.37796,
+        31.53272
+      ],
+      "description": "Desktop computer lab with red workstation counters, documented in the HBS1 photo set. The room number and floor are not verified.",
+      "status": "estimated",
+      "photoIds": [
+        "hbs1",
+        "hbs1-1",
+        "hbs1-2",
+        "hbs1-3"
+      ],
+      "keywords": [
+        "hbs1",
+        "hbs 1",
+        "computer lab 1",
+        "computer lab",
+        "computer science",
+        "cs lab",
+        "it lab",
+        "lab"
+      ],
+      "verifiedFacts": [
+        "Interior documented in developer-supplied HBS1 photographs",
+        "Desktop workstations and air conditioning are visible"
+      ],
+      "source": "Developer-supplied photographs (HBS1*). Building position is approximate.",
+      "notes": "Room number/floor unverified. Building position estimated."
+    },
+    {
+      "id": "dest-hbs-lab-2",
+      "name": "HBS Computer Lab 2",
+      "category": "laboratory",
+      "buildingId": "bld-hbs",
+      "nodeId": "hbs_entrance",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.37796,
+        31.53272
+      ],
+      "description": "A second desktop computer lab with red workstation counters, documented in the HBS2 photo set. The room number and floor are not verified.",
+      "status": "estimated",
+      "photoIds": [
+        "hbs2",
+        "hbs2-1",
+        "hbs2-3",
+        "hbs2-5",
+        "hbs2-6",
+        "hbs2-8"
+      ],
+      "keywords": [
+        "hbs2",
+        "hbs 2",
+        "computer lab 2",
+        "computer lab",
+        "computer science",
+        "cs lab",
+        "it lab",
+        "lab"
+      ],
+      "verifiedFacts": [
+        "Interior documented in developer-supplied HBS2 photographs",
+        "Desktop workstations and air conditioning are visible"
+      ],
+      "source": "Developer-supplied photographs (HBS2*). Building position is approximate.",
+      "notes": "Room number/floor unverified. Building position estimated."
+    },
+    {
+      "id": "dest-classroom-block",
+      "name": "Classroom Block",
+      "category": "classroom",
+      "buildingId": "bld-classroom",
+      "nodeId": "class_entrance",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.37838,
+        31.53282
+      ],
+      "description": "Teaching block with classrooms shown in the supplied photos: one tiered room and one with movable desks. Room numbers are not confirmed, so no room is invented here.",
+      "status": "estimated",
+      "photoIds": [
+        "classroom",
+        "classroom-1",
+        "classroom-2"
+      ],
+      "keywords": [
+        "classroom",
+        "class",
+        "lecture",
+        "room",
+        "first classroom",
+        "my classroom",
+        "teaching block"
+      ],
+      "verifiedFacts": [
+        "Classroom interiors documented in developer-supplied photographs",
+        "AV displays and ceiling fans are visible"
+      ],
+      "source": "Developer-supplied photographs (classc*). Building position is approximate.",
+      "notes": "Ask the administration to add verified room numbers and floors in Admin."
+    },
+    {
+      "id": "dest-cafeteria",
+      "name": "Cafeteria",
+      "category": "cafeteria",
+      "buildingId": "bld-cafeteria",
+      "nodeId": "cafeteria_entrance",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.37865,
+        31.533115
+      ],
+      "description": "Campus cafeteria documented in supplied photos and listed on the official facilities page. Its building position is a schematic placeholder, so treat the route as a guide and confirm on site.",
+      "status": "demonstration",
+      "photoIds": [
+        "cafe",
+        "cafe-1"
+      ],
+      "keywords": [
+        "cafeteria",
+        "cafe",
+        "food",
+        "lunch",
+        "snack",
+        "eat",
+        "dining",
+        "hungry"
+      ],
+      "verifiedFacts": [
+        "Cafeteria listed on official university facilities page",
+        "Interior documented in developer-supplied cafe photographs"
+      ],
+      "source": "Official facilities page + developer-supplied cafe photographs. Position is schematic.",
+      "notes": "Location is demonstration-only until verified."
+    },
+    {
+      "id": "dest-library",
+      "name": "Library",
+      "category": "library",
+      "buildingId": "bld-library",
+      "nodeId": "library_entrance",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.37809,
+        31.533185
+      ],
+      "description": "Library facilities are listed on the official university website, including study areas and book bank/photocopy services. No verified location or photograph was found, so its position is a schematic placeholder.",
+      "status": "demonstration",
+      "photoIds": [],
+      "keywords": [
+        "library",
+        "books",
+        "study",
+        "quiet place",
+        "book bank",
+        "research"
+      ],
+      "verifiedFacts": [
+        "Library facilities listed on official university website",
+        "Book bank and photocopy services listed on official website"
+      ],
+      "source": "Official facilities page (usa.edu.pk/best-university-campus-facilities). Position is schematic.",
+      "notes": "Location and photograph unverified. Ask campus staff or update in Admin."
+    },
+    {
+      "id": "dest-rc-building",
+      "name": "RC Building",
+      "category": "academic",
+      "buildingId": "bld-rc",
+      "nodeId": "rc_entrance",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.378885,
+        31.5326
+      ],
+      "description": "Red-brick rotunda building documented in supplied photos. 'RC' is kept as labelled in the source files; the full name and function are not verified.",
+      "status": "estimated",
+      "photoIds": [
+        "rc",
+        "rc-1",
+        "rc-2"
+      ],
+      "keywords": [
+        "rc",
+        "rc building",
+        "red brick",
+        "rotunda"
+      ],
+      "verifiedFacts": [
+        "Exterior documented in developer-supplied RC photographs",
+        "Red-brick rotunda with white pillars and paved forecourt"
+      ],
+      "source": "Developer-supplied photographs (RC*). Footprint is a schematic octagon.",
+      "notes": "Full name/function and exact outline unverified."
+    },
+    {
+      "id": "dest-love-garden",
+      "name": "Love Garden",
+      "category": "student",
+      "buildingId": null,
+      "nodeId": "love_garden",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.37835,
+        31.533185
+      ],
+      "description": "Landscaped lawn with palm trees and a covered canopy, documented in the supplied Love Garden photograph. The mapped point is an approximate schematic position.",
+      "status": "estimated",
+      "photoIds": [
+        "lovegarden"
+      ],
+      "keywords": [
+        "love garden",
+        "garden",
+        "lawn",
+        "sit",
+        "relax",
+        "outdoor",
+        "canopy"
+      ],
+      "verifiedFacts": [
+        "Outdoor lawn documented in developer-supplied Love Garden photograph"
+      ],
+      "source": "Developer-supplied photograph (lovegarden.jpeg). Point position is approximate.",
+      "notes": "Position estimated from the public satellite layout."
+    },
+    {
+      "id": "dest-playground",
+      "name": "Playground",
+      "category": "sports",
+      "buildingId": null,
+      "nodeId": "playground",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.37808,
+        31.5334
+      ],
+      "description": "Large open ground shown in the supplied Playground photograph. The mapped point and field outline are approximate; the direct path from the garden includes steps, while a longer accessible ramp route is also mapped.",
+      "status": "estimated",
+      "photoIds": [
+        "playground"
+      ],
+      "keywords": [
+        "playground",
+        "ground",
+        "sports",
+        "field",
+        "football",
+        "cricket",
+        "outdoor"
+      ],
+      "verifiedFacts": [
+        "Open ground documented in developer-supplied Playground photograph",
+        "Steps and covered walkway are visible in the photograph"
+      ],
+      "source": "Developer-supplied photograph (playground.jpeg). Point position is approximate.",
+      "notes": "Position estimated. Step-free route mapped via ramp."
+    },
+    {
+      "id": "dest-basketball",
+      "name": "Basketball Court",
+      "category": "sports",
+      "buildingId": null,
+      "nodeId": "basketball",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.37886,
+        31.5329
+      ],
+      "description": "Outdoor basketball hoop beside the red-brick RC Building, documented in the supplied photos. The court's mapped point is approximate.",
+      "status": "estimated",
+      "photoIds": [
+        "basketball",
+        "rc-1",
+        "rc-2"
+      ],
+      "keywords": [
+        "basketball",
+        "basketball court",
+        "hoop",
+        "sports",
+        "court"
+      ],
+      "verifiedFacts": [
+        "Outdoor basketball hoop documented beside RC Building in developer-supplied photographs"
+      ],
+      "source": "Developer-supplied photographs (basketball.jpeg, RC_1, RC_2). Point position is approximate.",
+      "notes": "Position estimated."
+    },
+    {
+      "id": "dest-admin",
+      "name": "Administration & Student Services",
+      "category": "administration",
+      "buildingId": "bld-admin",
+      "nodeId": "admin_entrance",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.379095,
+        31.533005
+      ],
+      "description": "Schematic placeholder for administration and student services. No specific office location was verified from public sources; confirm office names and locations on site.",
+      "status": "demonstration",
+      "photoIds": [],
+      "keywords": [
+        "admin",
+        "administration",
+        "office",
+        "student services",
+        "registrar",
+        "accounts"
+      ],
+      "verifiedFacts": [],
+      "source": "Schematic placeholder only. No public source verified office locations.",
+      "notes": "Demonstration-only destination."
+    },
+    {
+      "id": "dest-main-entrance",
+      "name": "Campus Main Entrance",
+      "category": "gate",
+      "buildingId": null,
+      "nodeId": "gate",
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": [
+        74.37924,
+        31.533198
+      ],
+      "description": "East-side campus access point at the Google Maps place pin for University of South Asia, on the OpenStreetMap campus boundary. The gate structure itself was not photographed.",
+      "status": "verified",
+      "photoIds": [],
+      "keywords": [
+        "main gate",
+        "entrance",
+        "gate",
+        "start",
+        "main entrance"
+      ],
+      "verifiedFacts": [
+        "Google Maps place pin: 31.533199, 74.3792398",
+        "On the OpenStreetMap campus boundary (way 689593892)"
+      ],
+      "source": "Google Maps place pin + OpenStreetMap way 689593892.",
+      "notes": "Coordinates verified from public map sources; gate structure not photographed."
+    },
+    {
+      "id": "dest-examination-office",
+      "name": "Examination Office",
+      "category": "administration",
+      "buildingId": null,
+      "nodeId": null,
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": null,
+      "description": "The Examination Office is requested as a destination in the project brief, but no verified office name or location was found in public sources. Ask the administration or add it in Admin once confirmed.",
+      "status": "unverified",
+      "photoIds": [],
+      "keywords": [
+        "examination",
+        "exam",
+        "examination office",
+        "exam office",
+        "results"
+      ],
+      "verifiedFacts": [],
+      "source": "Unverified. No public source confirmed this office's location.",
+      "notes": "Not mapped. Must not be presented as a real location until verified."
+    },
+    {
+      "id": "dest-a-block",
+      "name": "A Block",
+      "category": "academic",
+      "buildingId": null,
+      "nodeId": null,
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": null,
+      "description": "A Block is named in the project brief, but its existence and location at the Cantt Campus were not verified in public sources or supplied photographs. Administrator verification is required.",
+      "status": "unverified",
+      "photoIds": [],
+      "keywords": [
+        "a block",
+        "block a",
+        "room 204",
+        "204"
+      ],
+      "verifiedFacts": [],
+      "source": "Unverified. Named only in the project brief.",
+      "notes": "Not mapped. Do not invent rooms or coordinates."
+    },
+    {
+      "id": "dest-b-block",
+      "name": "B Block",
+      "category": "academic",
+      "buildingId": null,
+      "nodeId": null,
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": null,
+      "description": "B Block is named in the project brief, but its existence and location at the Cantt Campus were not verified in public sources or supplied photographs. Administrator verification is required.",
+      "status": "unverified",
+      "photoIds": [],
+      "keywords": [
+        "b block",
+        "block b"
+      ],
+      "verifiedFacts": [],
+      "source": "Unverified. Named only in the project brief.",
+      "notes": "Not mapped. Do not invent rooms or coordinates."
+    },
+    {
+      "id": "dest-washrooms",
+      "name": "Washrooms",
+      "category": "washroom",
+      "buildingId": null,
+      "nodeId": null,
+      "floor": null,
+      "roomNumber": null,
+      "coordinates": null,
+      "description": "Washroom locations have not yet been mapped or verified. Add confirmed locations in Admin so students can navigate to them.",
+      "status": "unverified",
+      "photoIds": [],
+      "keywords": [
+        "washroom",
+        "washrooms",
+        "toilet",
+        "restroom",
+        "bathroom"
+      ],
+      "verifiedFacts": [],
+      "source": "Unverified. No public source confirmed washroom locations.",
+      "notes": "Not mapped."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "gate",
+      "name": "Main Entrance",
+      "coordinates": [
+        74.37924,
+        31.533198
+      ],
+      "type": "gate",
+      "accessible": true,
+      "status": "verified",
+      "description": "East-side campus access point at the Google Maps place pin."
+    },
+    {
+      "id": "gate_plaza",
+      "name": "Entrance Plaza",
+      "coordinates": [
+        74.37914,
+        31.53316
+      ],
+      "type": "junction",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic junction just inside the main entrance."
+    },
+    {
+      "id": "east_junction",
+      "name": "East Junction",
+      "coordinates": [
+        74.37904,
+        31.5331
+      ],
+      "type": "junction",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic junction between the entrance, administration and RC Building."
+    },
+    {
+      "id": "admin_entrance",
+      "name": "Administration Entrance",
+      "coordinates": [
+        74.37899,
+        31.533
+      ],
+      "type": "building_entrance",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic entrance point on the west side of the Administration placeholder."
+    },
+    {
+      "id": "rc_junction",
+      "name": "RC Junction",
+      "coordinates": [
+        74.37897,
+        31.53299
+      ],
+      "type": "junction",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic junction north of the RC Building."
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball Court",
+      "coordinates": [
+        74.37886,
+        31.5329
+      ],
+      "type": "landmark",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic point for the outdoor basketball hoop."
+    },
+    {
+      "id": "rc_entrance",
+      "name": "RC Building Entrance",
+      "coordinates": [
+        74.37886,
+        31.53278
+      ],
+      "type": "building_entrance",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic entrance point on the north side of the RC rotunda."
+    },
+    {
+      "id": "central_plaza",
+      "name": "Central Plaza",
+      "coordinates": [
+        74.37862,
+        31.532995
+      ],
+      "type": "junction",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic central plaza south of the cafeteria placeholder."
+    },
+    {
+      "id": "cafeteria_entrance",
+      "name": "Cafeteria Entrance",
+      "coordinates": [
+        74.37864,
+        31.533045
+      ],
+      "type": "building_entrance",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic entrance point on the south side of the Cafeteria placeholder."
+    },
+    {
+      "id": "lawn_junction",
+      "name": "Garden Junction",
+      "coordinates": [
+        74.37842,
+        31.53308
+      ],
+      "type": "junction",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic junction between the central plaza, Love Garden and Library."
+    },
+    {
+      "id": "love_garden",
+      "name": "Love Garden",
+      "coordinates": [
+        74.37835,
+        31.533185
+      ],
+      "type": "landmark",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic point inside the Love Garden lawn."
+    },
+    {
+      "id": "library_entrance",
+      "name": "Library Entrance",
+      "coordinates": [
+        74.37813,
+        31.53305
+      ],
+      "type": "building_entrance",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic entrance point south of the Library placeholder."
+    },
+    {
+      "id": "west_junction",
+      "name": "West Junction",
+      "coordinates": [
+        74.37817,
+        31.53298
+      ],
+      "type": "junction",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic junction west of the Classroom Block."
+    },
+    {
+      "id": "hbs_entrance",
+      "name": "HBS Block Entrance",
+      "coordinates": [
+        74.37814,
+        31.53274
+      ],
+      "type": "building_entrance",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic entrance point east of the HBS Block placeholder."
+    },
+    {
+      "id": "class_entrance",
+      "name": "Classroom Block Entrance",
+      "coordinates": [
+        74.3783,
+        31.53268
+      ],
+      "type": "building_entrance",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic entrance point south of the Classroom Block placeholder."
+    },
+    {
+      "id": "playground_gate",
+      "name": "Playground Gate",
+      "coordinates": [
+        74.37825,
+        31.53328
+      ],
+      "type": "junction",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic junction at the east side of the Playground."
+    },
+    {
+      "id": "playground_ramp",
+      "name": "Playground Ramp",
+      "coordinates": [
+        74.37825,
+        31.53336
+      ],
+      "type": "junction",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic step-free approach along the east side of the Playground."
+    },
+    {
+      "id": "playground",
+      "name": "Playground",
+      "coordinates": [
+        74.37808,
+        31.5334
+      ],
+      "type": "landmark",
+      "accessible": true,
+      "status": "estimated",
+      "description": "Schematic point inside the Playground."
+    },
+    {
+      "id": "service_yard",
+      "name": "Service Yard",
+      "coordinates": [
+        74.37813,
+        31.53262
+      ],
+      "type": "service",
+      "accessible": false,
+      "status": "demonstration",
+      "description": "Schematic service point; connected only by a restricted lane."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-gate-walk",
+      "from": "gate",
+      "to": "gate_plaza",
+      "name": "Main Entrance Walkway",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": "Starts at the Google Maps entrance pin."
+    },
+    {
+      "id": "edge-entrance-plaza",
+      "from": "gate_plaza",
+      "to": "east_junction",
+      "name": "Entrance Plaza",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-admin-walk",
+      "from": "east_junction",
+      "to": "admin_entrance",
+      "name": "Administration Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-rc-walk",
+      "from": "east_junction",
+      "to": "rc_junction",
+      "name": "RC Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-basketball-path",
+      "from": "rc_junction",
+      "to": "basketball",
+      "name": "Basketball Court Path",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-rc-loop",
+      "from": "basketball",
+      "to": "rc_entrance",
+      "name": "RC Loop",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-central-walk",
+      "from": "rc_junction",
+      "to": "central_plaza",
+      "name": "Central Plaza Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-cafeteria-walk",
+      "from": "central_plaza",
+      "to": "cafeteria_entrance",
+      "name": "Cafeteria Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-garden-walk",
+      "from": "central_plaza",
+      "to": "lawn_junction",
+      "name": "Garden Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-love-garden-path",
+      "from": "lawn_junction",
+      "to": "love_garden",
+      "name": "Love Garden Path",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-library-walk",
+      "from": "lawn_junction",
+      "to": "library_entrance",
+      "name": "Library Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-west-walk",
+      "from": "library_entrance",
+      "to": "west_junction",
+      "name": "West Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-playground-walk",
+      "from": "lawn_junction",
+      "to": "playground_gate",
+      "name": "Playground Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-playground-steps",
+      "from": "playground_gate",
+      "to": "playground",
+      "name": "Playground Steps",
+      "pathType": "steps",
+      "accessible": false,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": "Direct route includes steps; not step-free."
+    },
+    {
+      "id": "edge-playground-ramp-1",
+      "from": "playground_gate",
+      "to": "playground_ramp",
+      "name": "Playground Ramp Approach",
+      "pathType": "ramp",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": "Step-free approach along the east side."
+    },
+    {
+      "id": "edge-playground-ramp-2",
+      "from": "playground_ramp",
+      "to": "playground",
+      "name": "Playground Accessible Path",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": "Longer step-free route to the Playground."
+    },
+    {
+      "id": "edge-hbs-walk",
+      "from": "west_junction",
+      "to": "hbs_entrance",
+      "name": "HBS Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-classroom-walk",
+      "from": "west_junction",
+      "to": "class_entrance",
+      "name": "Classroom Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-south-walk",
+      "from": "hbs_entrance",
+      "to": "class_entrance",
+      "name": "South Walk",
+      "pathType": "walkway",
+      "accessible": true,
+      "restricted": false,
+      "bidirectional": true,
+      "status": "estimated",
+      "notes": ""
+    },
+    {
+      "id": "edge-service-lane",
+      "from": "class_entrance",
+      "to": "service_yard",
+      "name": "Service Lane (restricted)",
+      "pathType": "service",
+      "accessible": false,
+      "restricted": true,
+      "bidirectional": true,
+      "status": "demonstration",
+      "notes": "Restricted service lane. Never used by the public router."
+    }
+  ],
+  "photos": [
+    {
+      "id": "basketball",
+      "src": "/images/campus/basketball.webp",
+      "title": "Basketball hoop beside the RC Building",
+      "caption": "Outdoor hoop, backboard and paved court beside the red-brick RC Building.",
+      "buildingId": "bld-rc",
+      "destinationId": "dest-basketball",
+      "landmarkNodeId": "basketball",
+      "status": "verified",
+      "tags": [
+        "basketball",
+        "sports",
+        "rc",
+        "outdoor"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/basketball.jpeg"
+    },
+    {
+      "id": "cafe",
+      "src": "/images/campus/cafe.webp",
+      "title": "Cafeteria dining hall",
+      "caption": "Black ceiling, hexagon wall panels and red, white and orange seating.",
+      "buildingId": "bld-cafeteria",
+      "destinationId": "dest-cafeteria",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "cafeteria",
+        "interior",
+        "dining"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/cafe.jpeg"
+    },
+    {
+      "id": "cafe-1",
+      "src": "/images/campus/cafe-1.webp",
+      "title": "Cafeteria seating area",
+      "caption": "Another view of the cafeteria dining hall and seating.",
+      "buildingId": "bld-cafeteria",
+      "destinationId": "dest-cafeteria",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "cafeteria",
+        "interior",
+        "seating"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/cafe_1.jpeg"
+    },
+    {
+      "id": "classroom",
+      "src": "/images/campus/classroom.webp",
+      "title": "Classroom with movable desks",
+      "caption": "Classroom with light wood desks, ceiling fans and a wall-mounted display.",
+      "buildingId": "bld-classroom",
+      "destinationId": "dest-classroom-block",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "classroom",
+        "desks",
+        "interior"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/classc.jpeg"
+    },
+    {
+      "id": "classroom-1",
+      "src": "/images/campus/classroom-1.webp",
+      "title": "Classroom with movable desks (second view)",
+      "caption": "Second angle of a classroom with group desks and a display.",
+      "buildingId": "bld-classroom",
+      "destinationId": "dest-classroom-block",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "classroom",
+        "desks",
+        "interior"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/classc_1.jpeg"
+    },
+    {
+      "id": "classroom-2",
+      "src": "/images/campus/classroom-2.webp",
+      "title": "Tiered lecture classroom",
+      "caption": "Tiered rows of seats and desks facing the front of the room.",
+      "buildingId": "bld-classroom",
+      "destinationId": "dest-classroom-block",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "classroom",
+        "lecture",
+        "tiered"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/classc_2.jpeg"
+    },
+    {
+      "id": "hbs1",
+      "src": "/images/campus/hbs1.webp",
+      "title": "HBS Computer Lab 1",
+      "caption": "Long red workstation counter with monitors and black chairs.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-1",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 1",
+        "computer lab",
+        "interior"
+      ],
+      "width": 960,
+      "height": 1280,
+      "originalFile": "Images/HBS1.jpeg"
+    },
+    {
+      "id": "hbs1-1",
+      "src": "/images/campus/hbs1-1.webp",
+      "title": "HBS Computer Lab 1 — workstation row",
+      "caption": "Row of desktop computers along a red counter.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-1",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 1",
+        "computer lab",
+        "interior"
+      ],
+      "width": 960,
+      "height": 1280,
+      "originalFile": "Images/HBS1_1.jpeg"
+    },
+    {
+      "id": "hbs1-2",
+      "src": "/images/campus/hbs1-2.webp",
+      "title": "HBS Computer Lab 1 — window side",
+      "caption": "Computer workstations beside frosted windows.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-1",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 1",
+        "computer lab",
+        "interior"
+      ],
+      "width": 960,
+      "height": 1280,
+      "originalFile": "Images/HBS1_2.jpeg"
+    },
+    {
+      "id": "hbs1-3",
+      "src": "/images/campus/hbs1-3.webp",
+      "title": "HBS Computer Lab 1 — central aisle",
+      "caption": "View down the central aisle between two rows of computers.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-1",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 1",
+        "computer lab",
+        "interior"
+      ],
+      "width": 960,
+      "height": 1280,
+      "originalFile": "Images/HBS1_3.jpeg"
+    },
+    {
+      "id": "hbs2",
+      "src": "/images/campus/hbs2.webp",
+      "title": "HBS Computer Lab 2",
+      "caption": "Curved ceiling section above red computer workstations.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-2",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 2",
+        "computer lab",
+        "interior"
+      ],
+      "width": 960,
+      "height": 1280,
+      "originalFile": "Images/HBS2.jpeg"
+    },
+    {
+      "id": "hbs2-1",
+      "src": "/images/campus/hbs2-1.webp",
+      "title": "HBS Computer Lab 2 — workstation row",
+      "caption": "Desktop workstations and projectors along a wall.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-2",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 2",
+        "computer lab",
+        "interior"
+      ],
+      "width": 960,
+      "height": 1280,
+      "originalFile": "Images/HBS2_1.jpeg"
+    },
+    {
+      "id": "hbs2-2",
+      "src": "/images/campus/hbs2-2.webp",
+      "title": "HBS Computer Lab 2 — wall-side row",
+      "caption": "Long row of computers under wall-mounted fans.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-2",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 2",
+        "computer lab",
+        "interior"
+      ],
+      "width": 960,
+      "height": 1280,
+      "originalFile": "Images/HBS2_2.jpeg"
+    },
+    {
+      "id": "hbs2-3",
+      "src": "/images/campus/hbs2-3.webp",
+      "title": "HBS Computer Lab 2 — red counters",
+      "caption": "Red workstation counters with monitors and chairs.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-2",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 2",
+        "computer lab",
+        "interior"
+      ],
+      "width": 960,
+      "height": 1280,
+      "originalFile": "Images/HBS2_3.jpeg"
+    },
+    {
+      "id": "hbs2-4",
+      "src": "/images/campus/hbs2-4.webp",
+      "title": "HBS Computer Lab 2 — window view",
+      "caption": "Computer row next to a large interior window.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-2",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 2",
+        "computer lab",
+        "interior"
+      ],
+      "width": 960,
+      "height": 1280,
+      "originalFile": "Images/HBS2_4.jpeg"
+    },
+    {
+      "id": "hbs2-5",
+      "src": "/images/campus/hbs2-5.webp",
+      "title": "HBS Computer Lab 2 — main aisle",
+      "caption": "Wide view of the lab's main aisle and workstation rows.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-2",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 2",
+        "computer lab",
+        "interior"
+      ],
+      "width": 960,
+      "height": 1280,
+      "originalFile": "Images/HBS2_5.jpeg"
+    },
+    {
+      "id": "hbs2-6",
+      "src": "/images/campus/hbs2-6.webp",
+      "title": "HBS Computer Lab 2 — wide view",
+      "caption": "Wide view across multiple rows of desktop computers.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-2",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 2",
+        "computer lab",
+        "interior"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/HBS2_6.jpeg"
+    },
+    {
+      "id": "hbs2-7",
+      "src": "/images/campus/hbs2-7.webp",
+      "title": "HBS Computer Lab 2 — side aisle",
+      "caption": "Side aisle with monitors on both sides.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-2",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 2",
+        "computer lab",
+        "interior"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/HBS2_7.jpeg"
+    },
+    {
+      "id": "hbs2-8",
+      "src": "/images/campus/hbs2-8.webp",
+      "title": "HBS Computer Lab 2 — reverse angle",
+      "caption": "Reverse view down the lab with curved ceiling detail.",
+      "buildingId": "bld-hbs",
+      "destinationId": "dest-hbs-lab-2",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "hbs",
+        "lab 2",
+        "computer lab",
+        "interior"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/HBS2_8.jpeg"
+    },
+    {
+      "id": "lovegarden",
+      "src": "/images/campus/lovegarden.webp",
+      "title": "Love Garden lawn",
+      "caption": "Open lawn with palm trees and a green-roof canopy in the distance.",
+      "buildingId": null,
+      "destinationId": "dest-love-garden",
+      "landmarkNodeId": "love_garden",
+      "status": "verified",
+      "tags": [
+        "love garden",
+        "lawn",
+        "outdoor",
+        "landmark"
+      ],
+      "width": 1152,
+      "height": 863,
+      "originalFile": "Images/lovegarden.jpeg"
+    },
+    {
+      "id": "playground",
+      "src": "/images/campus/playground.webp",
+      "title": "Playground ground",
+      "caption": "Large open ground bordered by trees, a boundary wall and a covered walkway.",
+      "buildingId": null,
+      "destinationId": "dest-playground",
+      "landmarkNodeId": "playground",
+      "status": "verified",
+      "tags": [
+        "playground",
+        "ground",
+        "sports",
+        "outdoor",
+        "landmark"
+      ],
+      "width": 1152,
+      "height": 863,
+      "originalFile": "Images/playground.jpeg"
+    },
+    {
+      "id": "rc",
+      "src": "/images/campus/rc.webp",
+      "title": "RC Building front view",
+      "caption": "Red-brick rotunda with white pillars and a patterned red-brick forecourt.",
+      "buildingId": "bld-rc",
+      "destinationId": "dest-rc-building",
+      "landmarkNodeId": "rc_entrance",
+      "status": "verified",
+      "tags": [
+        "rc",
+        "exterior",
+        "rotunda",
+        "landmark"
+      ],
+      "width": 1152,
+      "height": 863,
+      "originalFile": "Images/RC.jpeg"
+    },
+    {
+      "id": "rc-1",
+      "src": "/images/campus/rc-1.webp",
+      "title": "RC Building and basketball hoop",
+      "caption": "Red-brick RC Building on the left with an outdoor basketball hoop on the right.",
+      "buildingId": "bld-rc",
+      "destinationId": "dest-rc-building",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "rc",
+        "exterior",
+        "basketball",
+        "landmark"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/RC_1.jpeg"
+    },
+    {
+      "id": "rc-2",
+      "src": "/images/campus/rc-2.webp",
+      "title": "RC Building side view",
+      "caption": "Side view of the RC Building with the basketball hoop and palm trees.",
+      "buildingId": "bld-rc",
+      "destinationId": "dest-rc-building",
+      "landmarkNodeId": null,
+      "status": "verified",
+      "tags": [
+        "rc",
+        "exterior",
+        "basketball",
+        "landmark"
+      ],
+      "width": 1280,
+      "height": 960,
+      "originalFile": "Images/RC_2.jpeg"
+    }
+  ],
+  "landmarks": [
+    {
+      "nodeId": "rc_entrance",
+      "photoId": "rc",
+      "title": "RC Building",
+      "instruction": "Look for the red-brick rotunda with white pillars and a paved forecourt.",
+      "status": "verified"
+    },
+    {
+      "nodeId": "basketball",
+      "photoId": "basketball",
+      "title": "Basketball Court",
+      "instruction": "Look for the outdoor hoop and backboard beside the RC Building.",
+      "status": "verified"
+    },
+    {
+      "nodeId": "love_garden",
+      "photoId": "lovegarden",
+      "title": "Love Garden",
+      "instruction": "Look for the open lawn, palm trees and green canopy.",
+      "status": "verified"
+    },
+    {
+      "nodeId": "playground",
+      "photoId": "playground",
+      "title": "Playground",
+      "instruction": "Look for the large open ground and the covered walkway at its edge.",
+      "status": "verified"
+    }
+  ],
+  "qrCheckpoints": [
+    {
+      "id": "qr-hbs-lab-1",
+      "name": "HBS Computer Lab 1 — Entrance",
+      "code": "HBS-LAB-01",
+      "buildingId": "bld-hbs",
+      "nodeId": "hbs_entrance",
+      "floor": "Ground Floor",
+      "roomNumber": "G-01",
+      "position": [74.37802, 31.53270],
+      "category": "laboratory",
+      "description": "Scan at the HBS Computer Lab 1 entrance for lab access instructions and workstation assignments.",
+      "status": "active",
+      "instructions": "Enter through the main door. Turn left to reach the red workstation counters. Ask the lab assistant for a login credential.",
+      "floorPlanImageId": null
+    },
+    {
+      "id": "qr-hbs-lab-2",
+      "name": "HBS Computer Lab 2 — Entrance",
+      "code": "HBS-LAB-02",
+      "buildingId": "bld-hbs",
+      "nodeId": "hbs_entrance",
+      "floor": "First Floor",
+      "roomNumber": "F-02",
+      "position": [74.37802, 31.53268],
+      "category": "laboratory",
+      "description": "Scan at the HBS Computer Lab 2 entrance for lab opening hours and projector instructions.",
+      "status": "active",
+      "instructions": "Take the stairs to the first floor. Lab 2 is at the end of the corridor on the right. Projector remote is on the instructor's desk.",
+      "floorPlanImageId": null
+    },
+    {
+      "id": "qr-classroom-tiered",
+      "name": "Classroom Block — Tiered Lecture Room",
+      "code": "CLS-TIERED",
+      "buildingId": "bld-classroom",
+      "nodeId": "class_entrance",
+      "floor": "Ground Floor",
+      "roomNumber": "G-10",
+      "position": [74.37845, 31.53280],
+      "category": "classroom",
+      "description": "Scan for tiered lecture room capacity, AV display instructions and seating layout.",
+      "status": "active",
+      "instructions": "Enter through the south entrance. The tiered room is straight ahead on the left. AV remote is mounted near the whiteboard.",
+      "floorPlanImageId": null
+    },
+    {
+      "id": "qr-classroom-flexible",
+      "name": "Classroom Block — Flexible Classroom",
+      "code": "CLS-FLEX",
+      "buildingId": "bld-classroom",
+      "nodeId": "class_entrance",
+      "floor": "First Floor",
+      "roomNumber": "F-12",
+      "position": [74.37842, 31.53278],
+      "category": "classroom",
+      "description": "Scan for flexible classroom with movable desks and group work setup instructions.",
+      "status": "active",
+      "instructions": "Go up to the first floor. Flexible classroom F-12 is the first room on the right. Desks can be rearranged for group work.",
+      "floorPlanImageId": null
+    },
+    {
+      "id": "qr-admin-office",
+      "name": "Administration Office — Reception",
+      "code": "ADM-RECEP",
+      "buildingId": "bld-admin",
+      "nodeId": "admin_entrance",
+      "floor": "Ground Floor",
+      "roomNumber": "G-05",
+      "position": [74.37910, 31.53300],
+      "category": "administration",
+      "description": "Scan at the Administration reception for office hours, registrar services and student enquiries.",
+      "status": "active",
+      "instructions": "Enter through the west door. The reception desk is straight ahead. Office hours: 9:00 AM to 4:00 PM, Monday to Friday.",
+      "floorPlanImageId": null
+    },
+    {
+      "id": "qr-student-services",
+      "name": "Student Services Office",
+      "code": "STU-SVC",
+      "buildingId": "bld-admin",
+      "nodeId": "admin_entrance",
+      "floor": "First Floor",
+      "roomNumber": "F-03",
+      "position": [74.37912, 31.53298],
+      "category": "student",
+      "description": "Scan at Student Services for admissions, accounts and student record assistance.",
+      "status": "active",
+      "instructions": "Take the stairs to the first floor. Student Services is the first office on the left at the top of the stairs.",
+      "floorPlanImageId": null
+    },
+    {
+      "id": "qr-library-desk",
+      "name": "Library — Reference Desk",
+      "code": "LIB-REF",
+      "buildingId": "bld-library",
+      "nodeId": "library_entrance",
+      "floor": "Ground Floor",
+      "roomNumber": "G-01",
+      "position": [74.37813, 31.53305],
+      "category": "library",
+      "description": "Scan at the Library reference desk for book bank, photocopy and study area information.",
+      "status": "active",
+      "instructions": "Enter through the south entrance. The reference desk is on the left as you enter. Study areas are straight ahead.",
+      "floorPlanImageId": null
+    },
+    {
+      "id": "qr-cafeteria-counter",
+      "name": "Cafeteria — Service Counter",
+      "code": "CAFE-CTR",
+      "buildingId": "bld-cafeteria",
+      "nodeId": "cafeteria_entrance",
+      "floor": "Ground Floor",
+      "roomNumber": "G-01",
+      "position": [74.37864, 31.53305],
+      "category": "cafeteria",
+      "description": "Scan at the Cafeteria service counter for menu, prices and seating information.",
+      "status": "active",
+      "instructions": "Enter through the south entrance. The service counter is on the right. Seating area is straight ahead.",
+      "floorPlanImageId": null
+    },
+    {
+      "id": "qr-washroom-ground",
+      "name": "Washrooms — Ground Floor",
+      "code": "WASH-G",
+      "buildingId": null,
+      "nodeId": "central_plaza",
+      "floor": "Ground Floor",
+      "roomNumber": null,
+      "position": [74.37862, 31.532995],
+      "category": "washroom",
+      "description": "Scan at the Central Plaza washroom sign for ground floor washroom locations and accessibility notes.",
+      "status": "active",
+      "instructions": "Washrooms are beside the Central Plaza, near the Cafeteria entrance. Accessible stall is available.",
+      "floorPlanImageId": null
+    },
+    {
+      "id": "qr-washroom-first",
+      "name": "Washrooms — First Floor",
+      "code": "WASH-F",
+      "buildingId": "bld-hbs",
+      "nodeId": "hbs_entrance",
+      "floor": "First Floor",
+      "roomNumber": null,
+      "position": [74.37805, 31.53272],
+      "category": "washroom",
+      "description": "Scan near the HBS first-floor corridor for washroom locations on the first floor.",
+      "status": "active",
+      "instructions": "Take the stairs to the first floor of HBS Block. Washrooms are at the end of the corridor on the right.",
+      "floorPlanImageId": null
+    }
+  ],
+  "unassignedPhotoIds": []
+}
