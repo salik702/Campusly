@@ -50,3 +50,5 @@ node_modules/
 test-results/
 playwright-report/
 /Images/
+
+CAMPUSLY_VIDEO/
